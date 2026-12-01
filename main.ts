@@ -4,13 +4,14 @@ import { fileURLToPath } from "node:url";
 
 // One-star review of Planet Earth.
 // The joke treats the planet as a badly managed rental: gravity breaks
-// things, the weather has no refund policy, and the landlord (whoever runs
-// this place) has ignored every support ticket for the planet's whole
-// 4.5-billion-year lifetime. Three concrete grievances, one tight line.
+// things, it rains on the one day the laundry is out, and the landlord
+// (whoever runs this place) has ignored every support ticket for the
+// planet's whole 4.5-billion-year lifetime. Three concrete grievances,
+// one tight line.
 const OPENING = "One star.";
 const COMPLAINTS = [
   "Gravity keeps breaking my stuff",
-  "the weather has no refund policy",
+  "it rains on laundry day",
   "and the landlord has ignored my tickets for 4.5 billion years",
 ];
 
