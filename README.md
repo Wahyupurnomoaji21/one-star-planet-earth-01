@@ -21,7 +21,7 @@ MAKEFUN_OUTPUT_DIR=/tmp/planet-earth-one-star-out node main.ts
 cat /tmp/planet-earth-one-star-out/entry.txt
 ```
 
-`main.ts` assembles that single sentence (131 characters) from an opening
+`main.ts` assembles that single sentence (130 characters) from an opening
 rating and three concrete grievances, checks it against the 159-character
 limit, and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt`. No network, no
 secrets, no dependencies — just the planet, getting the review it deserves.
