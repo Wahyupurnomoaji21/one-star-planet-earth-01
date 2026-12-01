@@ -36,6 +36,14 @@ if (!review.startsWith(OPENING)) {
   throw new Error("review must open with its one-star rating");
 }
 
+if (review.includes("\n") || review.includes("\r")) {
+  throw new Error("review must be a single line");
+}
+
+if (review.trim().length !== review.length) {
+  throw new Error("review must not start or end with whitespace");
+}
+
 const here = dirname(fileURLToPath(import.meta.url));
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? join(here, "output");
 const outFile = join(outDir, "entry.txt");
